@@ -46,7 +46,7 @@ quantum-bell-state/
 
 3. **Install dependencies:**
    ```bash
-   pip install qiskit matplotlib pylatexenc seaborn
+   pip install qiskit matplotlib qiskit[visualization]
    ```
 
 4. **Run the script:**
